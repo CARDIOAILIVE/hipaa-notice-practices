@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice of Privacy Practices - CardioAI</title>
+    <style>
+        :root {
+            --primary-blue: #1e3a8a;
+            --accent-teal: #14b8a6;
+            --text-dark: #1f2937;
+            --text-gray: #6b7280;
+            --bg-light: #f9fafb;
+            --border-gray: #e5e7eb;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: white;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+        }
+
+        .header {
+            text-align: center;
+            padding: 2rem 0;
+            border-bottom: 4px solid var(--accent-teal);
+            margin-bottom: 2rem;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+        }
+
+        .logo-accent {
+            color: var(--accent-teal);
+        }
+
+        h1 {
+            color: var(--primary-blue);
+            font-size: 1.8rem;
+            margin: 1rem 0;
+        }
+
+        .effective-date {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-left: 4px solid var(--accent-teal);
+            margin: 2rem 0;
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        h2 {
+            color: var(--primary-blue);
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-teal);
+        }
+
+        h3 {
+            color: var(--primary-blue);
+            font-size: 1.1rem;
+            margin: 1.5rem 0 0.5rem 0;
+        }
+
+        p {
+            margin: 1rem 0;
+            color: var(--text-dark);
+        }
+
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+            color: var(--text-dark);
+        }
+
+        .highlight-box {
+            background: var(--bg-light);
+            border-left: 4px solid var(--accent-teal);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .important-notice {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .contact-box {
+            background: var(--primary-blue);
+            color: white;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .contact-box h3 {
+            color: white;
+            border-bottom: 2px solid var(--accent-teal);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-box p {
+            color: white;
+            margin: 0.5rem 0;
+        }
+
+        .contact-box a {
+            color: var(--accent-teal);
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border: 1px solid var(--border-gray);
+        }
+
+        th {
+            background: var(--primary-blue);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background: var(--bg-light);
+        }
+
+        .signature-section {
+            margin: 3rem 0;
+            padding: 2rem;
+            border: 2px solid var(--border-gray);
+            border-radius: 8px;
+        }
+
+        .signature-line {
+            border-top: 2px solid var(--text-dark);
+            margin: 2rem 0 0.5rem 0;
+            width: 60%;
+        }
+
+        .print-button {
+            background: var(--primary-blue);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 2rem 0;
+            display: block;
+            width: 100%;
+            max-width: 300px;
+            margin: 2rem auto;
+        }
+
+        .print-button:hover {
+            background: #1e40af;
+        }
+
+        @media print {
+            .print-button {
+                display: none;
+            }
+            
+            body {
+                padding: 0;
+            }
+
+            .container {
+                max-width: 100%;
+            }
+        }
+
+        .footer {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 2px solid var(--border-gray);
+            text-align: center;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">Cardio<span class="logo-accent">AI</span></div>
+            <h1>NOTICE OF PRIVACY PRACTICES</h1>
+            <p style="font-size: 1.1rem; margin-top: 1rem;">Protected Health Information (PHI)</p>
+        </div>
+
+        <div class="effective-date">
+            EFFECTIVE DATE: January 1, 2025
+        </div>
+
+        <div class="important-notice">
+            <strong>THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY.</strong>
+        </div>
+
+        <h2>1. Our Commitment to Your Privacy</h2>
+        <p>CardioAI is committed to protecting the privacy of your health information. We are required by law to:</p>
+        <ul>
+            <li>Maintain the privacy of your protected health information (PHI)</li>
+            <li>Provide you with this Notice of our legal duties and privacy practices</li>
+            <li>Follow the terms of the Notice currently in effect</li>
+            <li>Notify you if we are unable to agree to a requested restriction</li>
+            <li>Accommodate reasonable requests to receive communications of PHI by alternative means or locations</li>
+        </ul>
+
+        <h2>2. How We May Use and Disclose Your Health Information</h2>
+        
+        <h3>A. Treatment</h3>
+        <p>We may use and disclose your health information to provide, coordinate, or manage your healthcare and related services. This includes consultation between healthcare providers regarding your care and referrals to other healthcare providers.</p>
+        
+        <div class="highlight-box">
+            <strong>Example:</strong> Our AI-powered diagnostic system may share your cardiac imaging results with your cardiologist to develop a treatment plan. We may share your cardiovascular risk assessment with specialists involved in your care.
+        </div>
+
+        <h3>B. Payment</h3>
+        <p>We may use and disclose your health information to obtain payment for services we provide. This includes billing, collections, claims management, and determinations of eligibility and coverage.</p>
+        
+        <div class="highlight-box">
+            <strong>Example:</strong> We may submit claims to your health insurance company that include information about your cardiac monitoring services, diagnostic tests, and treatment received.
+        </div>
+
+        <h3>C. Healthcare Operations</h3>
+        <p>We may use and disclose your health information for our healthcare operations, including:</p>
+        <ul>
+            <li>Quality assessment and improvement activities</li>
+            <li>Training of healthcare professionals and students</li>
+            <li>Accreditation, certification, licensing, and credentialing</li>
+            <li>Review and auditing of healthcare services</li>
+            <li>Business planning and management</li>
+            <li>Customer service and complaint resolution</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Example:</strong> We may use your anonymized health data to improve our AI algorithms, train our cardiac care team, or evaluate the effectiveness of our cardiovascular risk prediction models.
+        </div>
+
+        <h3>D. Other Permitted and Required Uses and Disclosures</h3>
+        <p>We may also use and disclose your health information without your authorization in the following circumstances:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Purpose</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>As Required By Law</strong></td>
+                    <td>When federal, state, or local law requires disclosure</td>
+                </tr>
+                <tr>
+                    <td><strong>Public Health Activities</strong></td>
+                    <td>To prevent or control disease, injury, or disability; report births, deaths, suspected abuse or neglect</td>
+                </tr>
+                <tr>
+                    <td><strong>Health Oversight Activities</strong></td>
+                    <td>To authorized health oversight agencies for audits, investigations, inspections, and licensure</td>
+                </tr>
+                <tr>
+                    <td><strong>Judicial & Administrative Proceedings</strong></td>
+                    <td>In response to court orders, subpoenas, or discovery requests</td>
+                </tr>
+                <tr>
+                    <td><strong>Law Enforcement</strong></td>
+                    <td>To law enforcement officials for specific law enforcement purposes</td>
+                </tr>
+                <tr>
+                    <td><strong>Coroners, Medical Examiners, Funeral Directors</strong></td>
+                    <td>For identification purposes, cause of death determinations, or funeral arrangements</td>
+                </tr>
+                <tr>
+                    <td><strong>Organ & Tissue Donation</strong></td>
+                    <td>To organizations involved in procurement, banking, or transplantation</td>
+                </tr>
+                <tr>
+                    <td><strong>Research</strong></td>
+                    <td>For research purposes when approved by an Institutional Review Board or Privacy Board</td>
+                </tr>
+                <tr>
+                    <td><strong>Serious Threat to Health or Safety</strong></td>
+                    <td>To prevent or lessen a serious and imminent threat to health or safety</td>
+                </tr>
+                <tr>
+                    <td><strong>Military & Veterans</strong></td>
+                    <td>If you are a member of the armed forces or veteran</td>
+                </tr>
+                <tr>
+                    <td><strong>Workers' Compensation</strong></td>
+                    <td>For workers' compensation or similar programs</td>
+                </tr>
+                <tr>
+                    <td><strong>Specialized Government Functions</strong></td>
+                    <td>For national security, intelligence activities, protective services, or correctional institutions</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>3. Your Rights Regarding Your Health Information</h2>
+
+        <h3>A. Right to Inspect and Copy</h3>
+        <p>You have the right to inspect and obtain a copy of your health information that may be used to make decisions about your care. This includes medical and billing records. To request access, submit a written request to our Privacy Officer. We may charge a reasonable fee for copying and mailing costs.</p>
+
+        <h3>B. Right to Amend</h3>
+        <p>If you believe your health information is incorrect or incomplete, you may request an amendment. Requests must be made in writing and include a reason supporting your request. We may deny your request if the information:</p>
+        <ul>
+            <li>Was not created by us</li>
+            <li>Is not part of the records we maintain</li>
+            <li>Is not part of the information you would be permitted to inspect and copy</li>
+            <li>Is accurate and complete</li>
+        </ul>
+
+        <h3>C. Right to an Accounting of Disclosures</h3>
+        <p>You have the right to request an accounting of certain disclosures of your health information made by us during the six years prior to your request. This does not include disclosures for treatment, payment, healthcare operations, or disclosures made with your authorization.</p>
+
+        <h3>D. Right to Request Restrictions</h3>
+        <p>You have the right to request restrictions on certain uses and disclosures of your health information. We are not required to agree to your request, except in the case where the disclosure is to a health plan for payment or healthcare operations purposes and the information pertains solely to a healthcare item or service for which you have paid out-of-pocket in full.</p>
+
+        <h3>E. Right to Request Confidential Communications</h3>
+        <p>You have the right to request that we communicate with you about your health information by alternative means or at alternative locations. For example, you may request that we contact you at home rather than work, or via mail rather than phone.</p>
+
+        <h3>F. Right to a Paper Copy of This Notice</h3>
+        <p>You have the right to obtain a paper copy of this Notice at any time, even if you have agreed to receive it electronically. You may request a copy from our Privacy Officer or download it from our website.</p>
+
+        <h3>G. Right to Notification of a Breach</h3>
+        <p>You have the right to be notified in the event that we (or a Business Associate) discover a breach of your unsecured health information.</p>
+
+        <h2>4. Uses and Disclosures Requiring Your Written Authorization</h2>
+
+        <p>Other than as described in this Notice, we will not use or disclose your health information without your written authorization. The following uses and disclosures require your authorization:</p>
+
+        <ul>
+            <li><strong>Marketing purposes:</strong> We will not use or disclose your health information for marketing purposes without your authorization</li>
+            <li><strong>Sale of health information:</strong> We will not sell your health information without your authorization</li>
+            <li><strong>Psychotherapy notes:</strong> Most uses and disclosures of psychotherapy notes require your authorization</li>
+            <li><strong>Other purposes:</strong> Any other use or disclosure not described in this Notice</li>
+        </ul>
+
+        <p>You may revoke any authorization you provide at any time by submitting a written revocation to our Privacy Officer. The revocation will not affect any uses or disclosures already made in reliance on your authorization.</p>
+
+        <h2>5. Our Responsibilities</h2>
+
+        <p>We are required by law to:</p>
+        <ul>
+            <li>Maintain the privacy and security of your protected health information</li>
+            <li>Provide you with this Notice of our legal duties and privacy practices</li>
+            <li>Notify affected individuals following a breach of unsecured health information</li>
+            <li>Follow the terms of the Notice currently in effect</li>
+        </ul>
+
+        <div class="highlight-box">
+            <h3>Security Measures</h3>
+            <p>We implement appropriate physical, technical, and administrative safeguards to protect your health information, including:</p>
+            <ul>
+                <li>Encryption of electronic health information</li>
+                <li>Secure access controls and authentication</li>
+                <li>Regular security risk assessments</li>
+                <li>Employee training on privacy and security</li>
+                <li>Business Associate Agreements with third-party vendors</li>
+                <li>HIPAA-compliant AI and data processing systems</li>
+            </ul>
+        </div>
+
+        <h2>6. Changes to This Notice</h2>
+
+        <p>We reserve the right to change this Notice and to make the revised or changed Notice effective for health information we already have about you, as well as any information we receive in the future. We will post a copy of the current Notice on our website and in our facility. The Notice will contain the effective date on the first page.</p>
+
+        <h2>7. Complaints</h2>
+
+        <p>If you believe your privacy rights have been violated, you may file a complaint with us or with the Secretary of the Department of Health and Human Services. You will not be retaliated against for filing a complaint.</p>
+
+        <div class="highlight-box">
+            <h3>How to File a Complaint:</h3>
+            <p><strong>With CardioAI:</strong></p>
+            <ul>
+                <li>Contact our Privacy Officer using the information below</li>
+                <li>Submit a written complaint describing the violation</li>
+                <li>Include your contact information and details of the incident</li>
+            </ul>
+            <p><strong>With the Federal Government:</strong></p>
+            <ul>
+                <li>Office for Civil Rights, U.S. Department of Health and Human Services</li>
+                <li>200 Independence Avenue, S.W., Washington, D.C. 20201</li>
+                <li>Phone: 1-877-696-6775</li>
+                <li>Website: www.hhs.gov/ocr/privacy/hipaa/complaints</li>
+            </ul>
+        </div>
+
+        <div class="contact-box">
+            <h3>Contact Information</h3>
+            <p><strong>Privacy Officer:</strong> HIPAA Compliance Officer</p>
+            <p><strong>Organization:</strong> CardioAI</p>
+            <p><strong>Address:</strong> [Insert Your Address]</p>
+            <p><strong>Phone:</strong> <a href="tel:+16143567890">(614) 356-7890</a></p>
+            <p><strong>Email:</strong> <a href="mailto:privacy@cardioailive.com">privacy@cardioailive.com</a></p>
+            <p><strong>Website:</strong> <a href="https://www.cardioailive.com">www.cardioailive.com</a></p>
+            <p style="margin-top: 1rem;"><strong>Office Hours:</strong> Monday - Friday, 9:00 AM - 5:00 PM EST</p>
+        </div>
+
+        <h2>8. Acknowledgment of Receipt</h2>
+
+        <div class="signature-section">
+            <p><strong>I acknowledge that I have received a copy of CardioAI's Notice of Privacy Practices.</strong></p>
+            
+            <p style="margin-top: 2rem;"><strong>Patient/Legal Representative Name (Print):</strong></p>
+            <div class="signature-line"></div>
+
+            <p style="margin-top: 2rem;"><strong>Signature:</strong></p>
+            <div class="signature-line"></div>
+
+            <p style="margin-top: 2rem;"><strong>Date:</strong></p>
+            <div class="signature-line"></div>
+
+            <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-gray);">
+                <em>If signed by legal representative, please indicate relationship to patient:</em>
+            </p>
+            <div class="signature-line"></div>
+        </div>
+
+        <button class="print-button" onclick="window.print()">Print This Notice</button>
+
+        <div class="footer">
+            <p><strong>CardioAI Notice of Privacy Practices</strong></p>
+            <p>Effective Date: January 1, 2025</p>
+            <p>© 2025 CardioAI. All Rights Reserved.</p>
+            <p style="margin-top: 1rem;">This notice is available in alternative formats upon request.</p>
+        </div>
+    </div>
+
+    <script>
+        // Add print functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Optional: Add any interactive functionality here
+            console.log('HIPAA Notice of Privacy Practices loaded');
+        });
+    </script>
+</body>
+</html>
